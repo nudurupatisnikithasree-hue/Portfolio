@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced CSS Animations</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+</head>
+<style>
+    body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to left, #667eea, #764ba2);
+    text-align: center;    }
+    .main{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+    h1{
+        transition:all 0.5s ease ;
+    }
+    h1:hover{
+        transform: translateY(-10px);
+        color: green;
+        box-shadow: 5px 5px 15px red;
+    }
+     
+    .card{
+        width: 260px;
+        background: linear-gradient(to right, yellow, #01651c);
+        border-radius: 25px;
+        padding: 20px;
+        border: 5px solid skyblue;
+        transition: all 0.5s ease-in;
+    }
+    .card:hover{
+        transform: translate(5px,-5px);
+        box-shadow: 5px 5px 10px green;
+    }
+    button{
+        border-radius: 15px;
+        border-color: #764ba2;
+        background-color: #eff62b;
+        color: rgb(227, 68, 6);
+        font: bold;
+        transition: all 0.3s ease;
+        padding: 10px;
+    }
+    button:hover{
+        transform: translate(5px, 5px);
+        background-color: #54f8f8;
+        color: rgb(17, 17, 18);
+    }
+
+    .slid-card{
+        animation: slideIn 2s ease infinite ;
+    }
+    @keyframes slideIn {
+        from{
+            transform: translateX(-100%);
+        }
+        to{
+            transform: translateX(0);
+        }
+    }
+
+    .bounce-card{
+        animation: bounce 2s ease infinite;
+    }
+    @keyframes bounce {
+        0%{
+            transform: translateY(0);
+        }
+        100%{
+            transform: translateY(-20px);
+        }
+    }
+
+    .rotate-card{
+        position: relative;
+        animation: rotate 5s ease-out infinite;
+    }
+    @keyframes rotate {
+        from{
+            transform: rotate(0deg);
+        }
+        to{
+            transform: rotate(360deg);
+        }
+    }
+
+    .pulse-card{
+        animation: pulse 3s ease-in-out infinite;
+    }
+    @keyframes pulse{
+        0%{
+            transform: scale(1);
+            opacity: 1;
+        }
+        50%{
+            transform: scale(1.1);
+            opacity: 0.7;
+        }
+        100%{
+            transform: scale(1);
+            opacity: 1;
+        }
+    }
+
+    .loader{
+        height: 50px;
+        width: 50px;
+        border: 5px solid rgb(6, 6, 148);
+        border-radius: 50%;
+        margin: auto;
+        border-top: 5px solid whitesmoke;
+        animation: spin 1s ease infinite;
+    }
+    @keyframes spin {
+        from{
+            transform: rotate(0deg);
+        }
+        to{
+            transform: rotate(360deg);
+        }
+    }
+
+</style>
+<body>
+<h1>
+    Animation Examples
+</h1>
+<div class="main">
+    <div class = "card slid-card">
+        <h2>Slide card</h2>
+        <button>Click Me</button>
+    </div>
+
+    <div class = "card bounce-card">
+        <h2>Bounce card</h2>
+        <button>Click Me</button>
+    </div>
+
+    <div class = "card rotate-card">
+        <h2>Rotate card</h2>
+        <button>Click Me</button>
+    </div>
+
+    <div class = "card pulse-card">
+        <h2>pulse card</h2>
+        <button>Click Me</button>
+    </div>
+
+    <div class = "card">
+        <div class="loader"></div>
+        <h2>loader card</h2>
+        <button>Click Me</button>
+    </div>
+    
+</div>
+</body>
+</html>
+<!-- transition: property(all)     duration(2secounds )     timing(linear, ease, ease-in, ease-out, ease-in-out)    delay  -->
+
+<!-- trasform: translate(moving ex:lift...(xValue and yValue))   tralateX(ex:-5px)   traslateY(ex:5px)  scale(to change size)  rotate(deg)  opasity(to control trasprence)-->
+
+<!-- animation: name duration timimg-function delay iteration-count direction fill-mode play-state -->
+
+<!-- keyframe = defines how an element changes overtime
+sytax:@keyframe{
+      from{} //trasform property starting state
+      to{}   //ending state
+      } -->

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Application Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       <form>
+    <h2>Student Admission form</h2>
+    <fieldset>
+        <legend>Personal Details</legend>
+        <label>Full Name</label>
+       <br> <input type="text" autofocus placeholder="Enter full name"required >
+       <br>
+     <br>  <label>Email</label>
+       <br><input type="email"autofocus placeholder="Enter Email"required>
+<br>
+       <br><label>Password</label>
+       <br><input type="password"required>
+<br>
+       <br><label>Mobile Number</label>
+       <br><input type="tel" pattern="(0-9)(10)" placeholder="enter 10 digit Number"required>
+<br>
+       <br><label>Date of Birth</label>
+       <br><input type="date">
+<br>
+       <br><label>Age</label>
+       <br><input type="number" min="17" max="60">
+       </fieldset>
+       <fieldset>
+
+
+        <legend>Academic details</legend>
+
+<label>course</label>
+<select required >
+<option value="">select </option>
+<option>  B.tech </option>
+<option> MBA</option>
+<option>BAA</option>
+</select>
+<br>
+
+
+<br><label> Branch</label>
+<br><input type="text" list="Branches">
+<datalist id="Branches">
+    <option>CSE</option>
+    <option>AI/DS</option>
+    <option>ECE</option>
+    <option>ARTS & SCIENCE</option>
+</datalist>
+<br>
+
+<br> <label>percentage</label>
+<br><input type="range" min="40" max="99">
+       </fieldset>
+
+
+<fieldset>
+    <legend>Preferences</legend>
+    <br><label>Gender</label>
+     <input type="radio"name="Gender">Female
+     <input type="radio"name="Gender">Male
+     <br>
+<br>
+     <label>Languages Known</label>
+     <input type="checkbox">Telugu
+     <input type="checkbox">English
+     <input type="checkbox">Hindi
+<br>
+     <br><label>Upload Photo</label>
+     <input type="file">
+<br>
+     <br><label>Comments</label>
+     <textarea rows="5"></textarea>
+</fieldset>
+<button>Submit</button>
+<button>Cancel</button>
+</form>
+</body>
+</html>

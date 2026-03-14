@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient(to top,rgb(135, 178, 230),rgb(252, 126, 151) );
+            margin: 0;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            height: 100vh;
+            font-size: 25px;
+            color: white;
+        }
+        label{
+            font-size: 80px;
+            padding: 10px;
+            margin: 5px;
+        }
+        button{
+            border-radius: 10px;
+            width: 80px;
+            padding: 10px;
+            margin: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            color: white;
+            background-color:rgb(217, 144, 181);
+            transition: all 0.3s ease;
+        }
+        button:hover{
+           box-shadow:2px 2px ;
+            background-color:rgb(246, 90, 134);
+
+        }
+    </style>
+</head>
+<body>
+    <h1>Counter</h1>
+    <label id="number">0</label>
+    <div>
+        <button id="raise">Raise</button>
+        <button id="clear">Clear</button>
+        <button id="down">Down</button>
+    </div>
+    <p>
+    <script>
+        const labelValue = document.getElementById("number");
+        const raiseBtn = document.getElementById("raise");
+        const clearBtn = document.getElementById("clear");
+        const downBtn = document.getElementById("down");
+        const message = document.getElementById("message");
+        let count = 0;
+        raiseBtn.onclick = function(){
+            count++;
+            labelValue.textContent = count;
+        }
+        clearBtn.onclick = function(){
+            count = 0;
+            labelValue.textContent = count;
+        }
+        downBtn.onclick = function(){
+            count--;
+            labelValue.textContent = count;
+        }
+    </script>
+</body>
+</html>

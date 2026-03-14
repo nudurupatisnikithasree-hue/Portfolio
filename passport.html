@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Passport Application Form</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <h2>Passport Application Form</h2>
+        <fieldset>
+            <legend>Personal Details</legend>
+            <label>Full Name</label>
+            <br><input type="text" placeholder="Enter your full name" required>
+            <br>
+            <br>
+            <label>Date of Birth</label>
+            <br><input type="date">
+            <br>
+            <br>
+        <label>Gender</label>
+        <br><input type="radio" >Male
+        <input type="radio" >Female
+        <input type="radio" >other
+
+        <br>
+       <br> <label>Martial Status</label>
+<br><select required >
+<option value="">select </option>
+<option>  Married</option>
+<option>Single</option>
+</select>
+        </fieldset>
+        <fieldset>
+            <legend>Contact Details</legend>
+            <br>
+            <label>Email</label>
+            <br><input type="email">
+            <br>
+            <br>
+            <label>Mobile Number</label>
+            <br><input type="number" pattern="(0-9)(10)">
+            <br>
+            <br>
+            <label>Adress</label>
+            <br> <textarea rows="5"></textarea>
+           
+        </fieldset>
+        <fieldset>
+            <legend>Passport Details</legend>
+            <label>Type of Application</label>
+         <br><input type="radio">New Passport
+         <input type="radio">Reissue
+<br>
+         <br><lable>Passport Booklet Type</lable>
+         <br><input type="checkbox">36 pages
+         <input type="checkbox">60 pages
+<br>
+         <br><label>Upload Proof</label>
+         <br><input type="button" placeholder="Choose File">No File Choosen
+         
+        </fieldset>
+        <fieldset>
+            <legend>Declaration</legend>
+            <input type="checkbox">I hereby declare that the information given is true
+        </fieldset>
+
+        <br>
+        <button>Submit</button>
+        <button>Clear</button>
+    </form>    
+</body>
+</html>

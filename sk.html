@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{background:#0a0f1c;color:#e5e7eb;font-family:'Segoe UI',sans-serif;margin:0;padding:40px 20px;}
+        h1{color:#3b82f6;text-align:center;margin-bottom:30px;}
+        .projects{max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;gap:25px;justify-content:center;}
+        .project-card{background:#111827;border:1px solid #3b82f6;border-radius:12px;padding:20px;width:260px;transition:.3s;}
+        .project-card:hover{transform:translateY(-6px);box-shadow:0 12px 25px rgba(59,130,246,.35);}
+        .project-card h3{margin-bottom:10px;color:#3b82f6;font-size:20px;}
+        .project-card p{font-size:14px;margin-bottom:12px;color:#cbd5e1;}
+        .project-card a{color:#3b82f6;text-decoration:none;font-size:14px;}
+        .project-card a:hover{text-decoration:underline;}
+        /* ================= SKILLS ================= */
+  #skills{
+    background:#162032;
+    padding:120px 100px;
+    text-align:center;
+  }
+
+  #skills h2{
+    font-size:40px;
+    color:#3b82f6;
+    margin-bottom:60px;
+  }
+
+  .skills-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+  }
+
+  .skill-card{
+    width:260px;
+    padding:35px 25px;
+    border-radius:15px;
+    background:#1e293b;
+    border:1px solid #3b82f6;
+    transition:0.4s ease;
+    box-shadow:0 8px 25px rgba(0,0,0,0.4);
+  }
+
+  .skill-card h3{
+    font-size:22px;
+    margin-bottom:15px;
+    color:#3b82f6;
+  }
+
+  .skill-card ul{
+    list-style:disc;
+    padding-left:18px;
+    text-align:left;
+  }
+
+  .skill-card li{
+    font-size:15px;
+    line-height:1.6;
+    color:#cbd5e1;
+    margin-bottom:6px;
+  }
+
+  .skill-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(59,130,246,0.3);
+  }
+
+  /* make whole card clickable */
+  .skills-container a{
+    text-decoration:none;
+    color:inherit;
+  }
+
+    </style>
+</head>
+<body>
+    <section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-container">
+
+    <!-- HTML card -->
+
+      <div class="skill-card">
+        <h3>HTML</h3>
+        <ul>
+          <li>Built console-based applications like calculator and student management system.</li>
+          <li>Implemented OOP concepts: classes, objects, inheritance, polymorphism.</li>
+        </ul>
+      </div>
+  
+
+    <!-- CSS card -->
+ 
+      <div class="skill-card">
+        <h3>CSS</h3>
+        <ul>
+          <li>Styled portfolio website with modern colors and layouts.</li>
+          <li>Used Flexbox and Grid to make responsive designs.</li>
+          <li>Added animations and hover effects for cards and buttons.</li>
+        </ul>
+      </div>
+ 
+
+    <!-- Java card -->
+      <div class="skill-card">
+        <h3>Java</h3>
+        <ul>
+          <li>Built console-based applications like calculator and student management system.</li>
+          <li>Implemented OOP concepts: classes, objects, inheritance, polymorphism.</li>
+        </ul>
+      </div>
+
+
+    <!-- Data structures card -->
+
+      <div class="skill-card">
+        <h3>Data structures</h3>
+        <ul>
+          <li>Learning basics: arrays, linked lists, stacks, queues, and trees.</li>
+          <li>Practiced implementing simple algorithms and operations in Java/Python.</li>
+        </ul>
+      </div>
+  
+
+  </div>
+</section>
+
+</body>
+</html>

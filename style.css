@@ -1,0 +1,53 @@
+.body-background{
+    color: white;
+    font-family: Roboto,sans-serif;
+
+}
+.main-container,
+.main-container1 {
+  display: flex;
+  margin: 12px 18px;
+}
+
+/* messages from Pooja (right, blue) */
+.main-container {
+  justify-content: flex-end;
+}
+
+.main-container p {
+  background-color: #00bfff;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 20px;
+  max-width: 260px;
+}
+.main-container1 {
+  justify-content: flex-start;
+}
+
+.main-container1 p {
+  background-color: #6d6f78;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 20px;
+  max-width: 260px;
+}
+
+h1{
+    font-family: Roboto;
+    color: white;
+    text-align: center;
+}
+.root-container{
+    display: grid;
+  grid-template-columns: 50% 50%;
+}
+.card {
+    width: 360px;
+    margin: 40px auto;
+    background-color: black;  
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    align-content: center;
+    padding-bottom: 20px;
+}
+

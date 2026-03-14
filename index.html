@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Portfolio</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+/* ================= GLOBAL ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0a0f1c;
+    color:white;
+}
+
+/* Smooth fade animation */
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    position:sticky;
+    top:0;
+    background:#111827;
+    display:flex;
+    justify-content:flex-end;
+    padding:20px 80px;
+    z-index:1000;
+    box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:35px;
+    font-size:16px;
+    position:relative;
+    transition:0.3s;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:2px;
+    background:#3b82f6;
+    transition:0.4s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+nav a:hover{
+    color:#3b82f6;
+}
+nav{
+    position:sticky;
+    top:0;
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;   /* reduced side padding */
+    z-index:1000;
+    box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+.logo{
+    font-size:22px;
+    font-weight:600;
+    color:#3b82f6;
+}
+
+.nav-links{
+    display:flex;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    margin-left:35px;
+    font-size:16px;
+    position:relative;
+    transition:0.3s;
+}
+/* ================= HERO ================= */
+
+.header-container{
+    background:#0f172a;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 120px;
+    animation:fadeInUp 1s ease;
+}
+
+.header-container h1{
+    font-size:45px;
+    margin-bottom:15px;
+    color:#3b82f6;
+}
+
+.header-container p{
+    font-size:20px;
+    color:#cbd5e1;
+}
+
+.profile-img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #3b82f6;
+    box-shadow:0 15px 40px rgba(59,130,246,0.3);
+}
+.btn{
+    background-color:#3b82f6;
+    padding:16px 45px;
+    border-radius:8px;
+    text-decoration:none;
+    color:#000;
+    font-weight:600;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background-color:#3b82f6;
+}
+/* ================= ABOUT ================= */
+
+#about{
+    background:#111827;
+    padding:100px 120px;
+    animation:fadeInUp 1s ease;
+}
+
+#about h2{
+    color:#3b82f6;
+    margin-bottom:20px;
+}
+
+#about p{
+    font-size:18px;
+    color:#cbd5e1;
+    line-height:1.7;
+}
+
+/* ================= SKILLS ================= */
+
+#skills{
+    background:#162032;
+    padding:120px 100px;
+    text-align:center;
+}
+
+#skills h2{
+    font-size:40px;
+    color:#3b82f6;
+    margin-bottom:60px;
+}
+
+.skills-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.skill-card{
+    width:260px;
+    padding:35px 25px;
+    border-radius:15px;
+    background:#1e293b;
+    border:1px solid #3b82f6;
+    transition:0.4s ease;
+    box-shadow:0 8px 25px rgba(0,0,0,0.4);
+}
+
+.skill-card h3{
+    font-size:22px;
+    margin-bottom:15px;
+    color:#3b82f6;
+}
+
+.skill-card p{
+    font-size:15px;
+    line-height:1.6;
+    color:#cbd5e1;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(59,130,246,0.3);
+}
+
+/* ================= CONTACT ================= */
+
+#contact{
+    background:#1a2333;
+    padding:100px 120px;
+    text-align:center;
+}
+
+#contact h2{
+    color:#3b82f6;
+    margin-bottom:50px;
+    font-size:35px;
+}
+
+.contact-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.contact-card{
+    background:#111827;
+    padding:25px 30px;
+    border-radius:12px;
+    width:250px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+    transition:0.3s ease;
+}
+
+.contact-card h3{
+    color:#3b82f6;
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.contact-card p{
+    color:#cbd5e1;
+    font-size:14px;
+}
+
+.contact-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 12px 25px rgba(59,130,246,0.3);
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#0f172a;
+    text-align:center;
+    padding:20px;
+    color:#94a3b8;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    nav{
+        padding:20px 30px;
+    }
+
+    .header-container{
+        flex-direction:column;
+        text-align:center;
+        padding:80px 30px;
+    }
+
+    .profile-img{
+        margin-top:40px;
+    }
+
+    #about, #skills, #contact{
+        padding:80px 30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+     <div class="logo">{{Snikitha }}</div>
+      <div class="nav-links">
+     <a href="#Home">Home</a>  
+    <a href="ab.html">About</a>
+    <a href="edu.html">Education</a>
+    <a href="sk.html">Skills</a>
+    <a href="#contact">Contact</a>
+
+</div>
+</nav>
+<section id="Home">
+<header class="header-container">
+    <div>
+        <h1>NUDURUPATI SNIKITHA SREE</h1>
+        <p>Y25-29, Aziz Nagar, CSE</p>
+        <br>
+        <a href="project.html" class="btn">My Projects</a>
+    </div>
+    <div>
+        <img src="cc.jpeg" alt="profile" class="profile-img">
+    </div>
+</header>
+</section>
+
+
+
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-container">
+        <div class="contact-card">
+            <h3>Email</h3>
+            <p>snikithasree2007@gmail.com</p>
+        </div>
+        <div class="contact-card">
+            <h3>Phone</h3>
+            <p>+91 7298461852</p>
+        </div>
+        <div class="contact-card">
+            <h3>Location</h3>
+            <p>Hyderabad, India</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Snikitha Portfolio
+</footer>
+
+</body>
+</html> 
